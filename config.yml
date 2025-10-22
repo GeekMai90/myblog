@@ -26,9 +26,9 @@ params:
   # 个人资料模式设置
   profileMode:
     enabled: true
-    title: "我的博客" # 主页标题
-    subtitle: "欢迎来到我的博客" # 主页副标题
-    imageUrl: "https://i.imgur.com/YL2n9aJ.png" # 示例图片URL，您可以替换或删除
+    title: "麦先生的中医学习之旅" # 主页标题
+    subtitle: "跟倪师学习中医，分享学习心得" # 主页副标题
+    imageUrl: "https://raw.githubusercontent.com/GeekMai90/image/refs/heads/main/avatar.png" # 示例图片URL，您可以替换或删除
     imageWidth: 120
     imageHeight: 120
     buttons:
