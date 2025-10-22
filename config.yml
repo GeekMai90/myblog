@@ -1,21 +1,26 @@
 baseURL: "/"
 languageCode: "zh-cn"
-title: "我的博客"
+title: "麦先生的中医学习之旅"
 theme: "PaperMod"
 
-# 添加这些基本参数
-pagination:
-  pagerSize: 5
+# 正确的分页配置
+paginate: 5
 summaryLength: 30
 
 params:
-  # 环境：development 可避免注入 schema_json（先恢复站点，模板后续再修）
-  env: "development"
+  # 生产环境设置（部署后可以改为 production）
+  env: "production"
+
   # 显示完整的帖子内容在首页
   showFullTextInMainFeed: true
 
   # 启用深色模式切换
   defaultTheme: auto # dark, light, auto
+
+  # 禁用 Google Analytics 以解决模板缺失问题
+  analytics:
+    google:
+      SiteVerificationTag: ""
 
   # 个人资料模式设置
   profileMode:
@@ -34,7 +39,7 @@ params:
   # 社交图标
   socialIcons:
     - name: github
-      url: "https://github.com/实际用户名" # 替换为您的 GitHub 用户名
+      url: "https://github.com/yourusername" # 替换为您的 GitHub 用户名
     - name: email
       url: "mailto:your-email@example.com" # 替换为您的邮箱
 
