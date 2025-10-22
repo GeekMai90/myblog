@@ -1,0 +1,91 @@
+baseURL: "/"
+languageCode: "zh-cn"
+title: "我的博客"
+theme: "PaperMod"
+
+# 添加这些基本参数
+pagination:
+  pagerSize: 5
+summaryLength: 30
+
+params:
+  # 环境：development 可避免注入 schema_json（先恢复站点，模板后续再修）
+  env: "development"
+  # 显示完整的帖子内容在首页
+  showFullTextInMainFeed: true
+
+  # 启用深色模式切换
+  defaultTheme: auto # dark, light, auto
+
+  # 个人资料模式设置
+  profileMode:
+    enabled: true
+    title: "我的博客" # 主页标题
+    subtitle: "欢迎来到我的博客" # 主页副标题
+    imageUrl: "https://i.imgur.com/YL2n9aJ.png" # 示例图片URL，您可以替换或删除
+    imageWidth: 120
+    imageHeight: 120
+    buttons:
+      - name: 文章
+        url: posts
+      - name: 关于
+        url: about
+
+  # 社交图标
+  socialIcons:
+    - name: github
+      url: "https://github.com/实际用户名" # 替换为您的 GitHub 用户名
+    - name: email
+      url: "mailto:your-email@example.com" # 替换为您的邮箱
+
+  # 显示阅读时间
+  ShowReadingTime: true
+
+  # 显示分享按钮
+  ShowShareButtons: true
+
+  # 显示文章的目录
+  ShowToc: true
+
+  # 显示面包屑导航
+  ShowBreadCrumbs: true
+
+  # 显示代码复制按钮
+  ShowCodeCopyButtons: true
+
+# 菜单配置
+menu:
+  main:
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 10
+    - identifier: categories
+      name: 分类
+      url: /categories/
+      weight: 15
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 20
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 30
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 40
+
+# 启用搜索功能
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+# 启用归档页面
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false

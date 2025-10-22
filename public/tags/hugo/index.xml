@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Hugo on 我的博客</title>
+    <link>//localhost:1313/tags/hugo/</link>
+    <description>Recent content in Hugo on 我的博客</description>
+    <generator>Hugo -- 0.147.4</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0800</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>我的第一篇博客</title>
+      <link>//localhost:1313/posts/my-first-post/</link>
+      <pubDate>Wed, 22 Oct 2025 00:00:00 +0800</pubDate>
+      <guid>//localhost:1313/posts/my-first-post/</guid>
+      <description>&lt;h2 id=&#34;欢迎来到我的博客&#34;&gt;欢迎来到我的博客&lt;/h2&gt;
+&lt;p&gt;这是我用 Hugo 创建的第一篇博客文章。&lt;/p&gt;
+&lt;p&gt;Hugo 是一个非常快速的静态网站生成器，使用 Markdown 格式编写内容非常方便。&lt;/p&gt;
+&lt;h3 id=&#34;为什么选择-hugo&#34;&gt;为什么选择 Hugo?&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;超快的构建速度&lt;/li&gt;
+&lt;li&gt;简单易用&lt;/li&gt;
+&lt;li&gt;丰富的主题选择&lt;/li&gt;
+&lt;li&gt;强大的功能&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
