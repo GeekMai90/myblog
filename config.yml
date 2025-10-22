@@ -4,7 +4,8 @@ title: "麦先生的中医学习之旅"
 theme: "PaperMod"
 
 # 正确的分页配置
-paginate: 5
+pagination:
+  pagerSize: 5
 summaryLength: 30
 
 params:
